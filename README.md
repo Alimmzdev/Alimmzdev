@@ -4,7 +4,7 @@
 
 # Hi, I'm Ali 👋
 
-### Senior Android Engineer building reliable, scalable mobile products
+### Android Engineer building reliable, scalable mobile products
 
 [![Email](https://img.shields.io/badge/Email-Ali.Mohammadzadeh.Dev%40outlook.com-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:Ali.mohammadzadeh.dev@outlook.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Alimmzdev-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/Alimmzdev)
@@ -16,13 +16,13 @@
 
 ## About Me
 
-I'm a **Senior Android Engineer with 5+ years of experience** building production applications across **fintech, B2B, and consumer domains**. I focus on scalable architecture, production reliability, and high-impact product delivery.
+I'm a **Android Engineer with 5+ years of experience** building production applications across **fintech, B2B, and consumer domains**. I focus on scalable architecture, production reliability, and high-impact product delivery.
 
 - Built and maintained **5 B2B products** supporting **5,000 daily users**
 - Contributed to a cryptocurrency product serving **2M+ users**
 - Experienced with **multi-module Clean Architecture**, offline-first systems, and real-time features
 - Use **AI-assisted engineering workflows** to accelerate refactoring and repetitive implementation
-- Open to **Senior Android Engineer opportunities across Europe and remote teams**
+- Open to **Android Engineer opportunities across Europe and remote teams**
 
 ## Impact at a Glance
 
@@ -108,7 +108,7 @@ A **Kotlin Multiplatform** project focused on movie discovery and personalized r
 ## Professional Focus
 
 ```kotlin
-data class SeniorAndroidEngineer(
+data class AndroidEngineer(
     val architecture: List<String> = listOf(
         "Clean Architecture",
         "Multi-Module Architecture",
@@ -139,7 +139,7 @@ data class SeniorAndroidEngineer(
 
 ### Let's build something meaningful
 
-I'm open to **Senior Android Engineer** opportunities and collaborations.
+I'm open to **Android Engineer** opportunities and collaborations.
 
 [![Contact Me](https://img.shields.io/badge/Contact_Me-Ali.Mohammadzadeh.Dev%40outlook.com-7F52FF?style=for-the-badge&logo=microsoftoutlook&logoColor=white)](mailto:Ali.mohammadzadeh.dev@outlook.com)
 
