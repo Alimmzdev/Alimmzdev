@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:7F52FF,50:536DFE,100:0D1117&text=Ali%20Mohammadzadeh&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Senior%20Android%20Engineer%20%E2%80%A2%20Scalable%20Mobile%20Architecture%20%E2%80%A2%20Production%20Reliability&descAlignY=57&descSize=16" alt="Ali Mohammadzadeh - Senior Android Engineer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:7F52FF,50:536DFE,100:0D1117&text=Ali%20Mohammadzadeh&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Android%20Engineer%20%E2%80%A2%20Scalable%20Mobile%20Architecture%20%E2%80%A2%20Production%20Reliability&descAlignY=57&descSize=16" alt="Ali Mohammadzadeh - Senior Android Engineer" />
 
 # Hi, I'm Ali 👋
 
